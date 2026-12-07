@@ -5,7 +5,7 @@ id: education
 
 <div class="container">
 
-**Bachelor of the Arts - Theater**
+**Bachelor of Arts in Theater**
 
 August 2004 - May 2008
 

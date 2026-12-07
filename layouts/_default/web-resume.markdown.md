@@ -2,7 +2,7 @@
 
 {{ with .Params.Description }}{{ . }}{{ end }}
 
-{{ with .Resources.Get "sections/head-005-contact.md" }}{{ .Content | replaceRE "[🏠📞📧🌐📍]" "" | transform.HTMLToMarkdown | replaceRE `[[:space:]]{2,}` " " | safeHTML }}{{ end }}
+{{ with .Resources.Get "sections/head-005-contact.md" }}{{ .Content | replaceRE "[🏠📞📧🌐📍💼]" "" | transform.HTMLToMarkdown | replaceRE `[[:space:]]{2,}` " " | safeHTML }}{{ end }}
 
 {{ with .Resources.Get "sections/head-007-summary.md" -}}
 ## Professional Summary

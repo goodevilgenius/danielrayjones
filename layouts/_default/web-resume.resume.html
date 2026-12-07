@@ -25,7 +25,7 @@
 
     {{ with .Resources.Get "sections/head-005-contact.md" }}
     <aside id="{{ .Params.id }}" class="{{ .Params.class }}">
-        {{ .Content | replaceRE "[🏠📞📧🌐📍]" "" | replaceRE `\s{2,}` " " | safeHTML }}
+        {{ .Content | replaceRE "[🏠📞📧🌐📍💼]" "" | replaceRE `\s{2,}` " " | safeHTML }}
     </aside>
     {{ end }}
 
