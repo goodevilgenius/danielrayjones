@@ -2,7 +2,7 @@
 
 Software Engineer and Architect
 
-Fort Bend, TX 77069 +1 (704) 326-1626 [dan@danielrayjones.com](mailto:dan@danielrayjones.com) [https://danielrayjones.com/](https://danielrayjones.com/) Open to remote positions
+Fort Bend, TX 77069 +1 (704) 326-1626 [dan@danielrayjones.com](mailto:dan@danielrayjones.com) [linkedin.com/in/danjones000](https://www.linkedin.com/in/danjones000/) [https://danielrayjones.com/](https://danielrayjones.com/) Open to remote positions
 
 ## Professional Summary
 
@@ -157,7 +157,7 @@ Selection of assorted freelance projects
 
 ## Education
 
-**Bachelor of the Arts - Theater**
+**Bachelor of Arts in Theater**
 
 August 2004 - May 2008
 
