@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=https://taskfile.dev/schema.json
+
+version: '3'
+
+tasks:
+  build:
+    desc: Build site locally in public directory
+    cmds:
+      - hugo --cleanDestinationDir --destination public
+  service:
+    desc: "Runs a hugo server through systemd-run, and writes the service name to server.json"
+    generates:
+      - "server.json"
+    cmds:
+      - systemd-run --user --json=short --same-dir hugo server -p 3434 > server.json
+      - '[[ "$(systemctl --user show $(jq -r .unit < server.json) --property ActiveState --value)" == active ]]'
+  kill:
+    desc: Kills running services
+    cmds:
+      - "systemctl --user stop $(jq -r .unit < server.json)"
+      - rm server.json
+  genpdf:
+    desc: Generates resume PDF
+    cmds:
+      - task: service
+      - cmd: chromium-browser --headless --no-sandbox --disable-gpu --no-pdf-header-footer --virtual-time-budget=8000 --print-to-pdf=./content/web/dan-jones-resume.pdf http://localhost:3434/web/dan-jones-resume.html
+      - task: kill
