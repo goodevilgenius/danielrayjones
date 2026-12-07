@@ -4,7 +4,7 @@
   url: https://oteemo.com/
   title: Senior Consultant
   start:
-    datetime: 2021-09
+    datetime: 2024-09
     text: September 2024
   end:
     text: present
@@ -13,6 +13,7 @@
     - Architected migration of monolithic infrastructure to microservices, improving scalability and maintainability.
     - Mentored and led junior developers; conducted interviews and code reviews.
     - Developed AI‑driven container hardening integration for DefectDojo to automate vulnerability remediation.
+    - Contributed to AXIOM AI Delivery Framework
   tech: go, microservices, node, MySql, React, Docker
 
 -
@@ -21,10 +22,10 @@
   url: https://lenderhomepage.com
   title: Principal Software Engineer
   start:
-    datetime: 2021-08
+    datetime: 2024-08
     text: August 2024
   end:
-    datetime: 2021-09
+    datetime: 2024-09
     text: September 2024
   res:
     - Developed and maintained critical backend services for mortgage lending platform, ensuring high availability and data integrity.
@@ -165,7 +166,7 @@
 
 -
   id: ut
-  name: University of Texas &ndash; Mechanical Engineering Department
+  name: University of Texas -; Mechanical Engineering Department
   url: https://www.me.utexas.edu/
   title: Programmer
   start:
@@ -182,7 +183,7 @@
 
         - Designed MySQL database to hold information about past Senior Design Projects
 
-        Built from scratch front-end to search database and display information.
+        - Built from scratch front-end to search database and display information.
     - >
         &ldquo;Intranet&rdquo; site
 

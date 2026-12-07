@@ -24,6 +24,7 @@ September 2024 - present
 - Architected migration of monolithic infrastructure to microservices, improving scalability and maintainability.
 - Mentored and led junior developers; conducted interviews and code reviews.
 - Developed AI‑driven container hardening integration for DefectDojo to automate vulnerability remediation.
+- Contributed to AXIOM AI Delivery Framework
 
 Used: go, microservices, node, MySql, React, Docker
 
@@ -114,14 +115,15 @@ Web developer (primarily focused on back-end) for two major news organizations: 
 
 Used: PHP, WordPress, HTML, CSS, Javascript, jQuery, MySQL, Memcache
 
-**Programmer** / [University of Texas &ndash; Mechanical Engineering Department](https://www.me.utexas.edu/)   
+**Programmer** / [University of Texas -; Mechanical Engineering Department](https://www.me.utexas.edu/)   
 May 2008 - May 2010
 
 Maintained website, wrote news stories, and oversaw a number of projects to improve the website<span class="noprint">, including:</span>
 
 - [*Senior Design Projects Database*](https://web.archive.org/web/20090326150754/https://www.me.utexas.edu/sdp/previousprojects.php)
   
-  - Designed MySQL database to hold information about past Senior Design Projects Built from scratch front-end to search database and display information.
+  - Designed MySQL database to hold information about past Senior Design Projects
+  - Built from scratch front-end to search database and display information.
 - “Intranet” site
   
   - Built Wordpress site to host department updates, and information specifically for faculty and staff.
