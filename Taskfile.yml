@@ -7,7 +7,7 @@ tasks:
     desc: Build site locally in public directory
     cmds:
       - hugo --cleanDestinationDir --destination public
-  service:
+  serve:
     desc: "Runs a hugo server through systemd-run, and writes the service name to server.json"
     generates:
       - "server.json"
@@ -19,9 +19,12 @@ tasks:
     cmds:
       - "systemctl --user stop $(jq -r .unit < server.json)"
       - rm server.json
+  pdf:
+    desc: Generates a resume PDF if there hugo server is already running on port 3434. Run task serve to start server.
+    cmd: chromium-browser --headless --no-sandbox --disable-gpu --no-pdf-header-footer --virtual-time-budget=8000 --print-to-pdf=./content/web/dan-jones-resume.pdf http://localhost:3434/web/dan-jones-resume.html
   genpdf:
-    desc: Generates resume PDF
+    desc: Starts a hugo server, generates the resume PDF, and then kills the hugo server afterwards.
     cmds:
-      - task: service
-      - cmd: chromium-browser --headless --no-sandbox --disable-gpu --no-pdf-header-footer --virtual-time-budget=8000 --print-to-pdf=./content/web/dan-jones-resume.pdf http://localhost:3434/web/dan-jones-resume.html
+      - task: serve
+      - task: pdf
       - task: kill

@@ -3,3 +3,4 @@
 *.~undo-tree~
 .hugo_build.lock
 public/
+server.json
