@@ -1,8 +1,11 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
     <head>
 
-        <title>{{ .Title }}</title>
+        <meta charset="utf-8"/>
+        {{- $name := .Params.post_title | default .Title | replaceRE "[^\x00-\x7F]" "" | strings.TrimSpace }}
+        <title>{{ $name }} - {{ with .Params.Description }}{{ . | markdownify }}{{ end }}</title>
+        <meta name="description" content="{{ $name }}, {{ with .Params.Description }}{{ . | markdownify }}{{ end }}"/>
 
         <link rel="preconnect" href="https://fonts.googleapis.com"/>
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
@@ -16,19 +19,19 @@
 <body>
 
     <header>
-    <h1>{{ with .Params.post_title }}{{ . | markdownify }}{{ else }}{{ .Title | markdownify }}{{ end }}</h1>
+    <h1>{{ $name }}</h1>
     {{ with .Params.Description }}<p>{{ . | markdownify }}</p>{{ end }}
     </header>
 
     {{ with .Resources.Get "sections/head-005-contact.md" }}
     <aside id="{{ .Params.id }}" class="{{ .Params.class }}">
-        {{ .Content }}
+        {{ .Content | replaceRE "[🏠📞📧🌐📍]" "" | replaceRE `\s{2,}` " " | safeHTML }}
     </aside>
     {{ end }}
 
     {{ with .Resources.Get "sections/head-007-summary.md" }}
     <aside id="{{ .Params.id }}" class="{{ .Params.class }}">
-        <h2>Objectives</h3>
+        <h2>Professional Summary</h2>
         {{ .Content }}
     </aside>
     {{ end }}

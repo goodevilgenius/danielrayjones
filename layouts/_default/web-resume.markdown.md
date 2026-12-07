@@ -1,15 +1,15 @@
-# {{ with .Params.post_title }}{{ . }}{{ else }}{{ .Title | markdownify }}{{ end }}
+# {{ with .Params.post_title }}{{ . | replaceRE "[^\x00-\x7F]" "" | strings.TrimSpace }}{{ else }}{{ .Title | markdownify }}{{ end }}
 
 {{ with .Params.Description }}{{ . }}{{ end }}
 
-{{ with .Resources.Get "sections/head-005-contact.md" }}{{ .Content | transform.HTMLToMarkdown | safeHTML }}{{ end }}
+{{ with .Resources.Get "sections/head-005-contact.md" }}{{ .Content | replaceRE "[🏠📞📧🌐📍]" "" | transform.HTMLToMarkdown | replaceRE `[[:space:]]{2,}` " " | safeHTML }}{{ end }}
 
 {{ with .Resources.Get "sections/head-007-summary.md" -}}
-## Objectives
+## Professional Summary
 
-{{ .Content | transform.HTMLToMarkdown | safeHTML }}{{ end }}
+{{ .Content | transform.HTMLToMarkdown | htmlUnescape | safeHTML }}{{ end }}
 
-{{ with .Resources.Get "sections/head-010-skills.md" }}{{ .Content | transform.HTMLToMarkdown | safeHTML }}{{ end }}
+{{ with .Resources.Get "sections/head-010-skills.md" }}{{ .Content | transform.HTMLToMarkdown | htmlUnescape | safeHTML }}{{ end }}
 
 {{ with .Resources.Get "data/jobs.yaml" -}}
 {{- with . | transform.Unmarshal -}}
