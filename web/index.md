@@ -1,19 +1,19 @@
-# 🧑‍💻 Dan Jones
+# Dan Jones
 
 Software Engineer and Architect
 
-🏠 Fort Bend, TX 77069 📞 +1 (704) 326-1626 📧 [dan@danielrayjones.com](mailto:dan@danielrayjones.com) 🌐 [https://danielrayjones.com/](https://danielrayjones.com/) 📍 Open to remote positions
+Fort Bend, TX 77069 +1 (704) 326-1626 [dan@danielrayjones.com](mailto:dan@danielrayjones.com) [https://danielrayjones.com/](https://danielrayjones.com/) Open to remote positions
 
-## Objectives
+## Professional Summary
 
 Strategic and results‑driven Solution Architect with 10+ years of experience designing and delivering scalable, secure, and high‑availability systems across cloud and on‑prem environments. Proven expertise in cloud architecture (AWS/GCP), microservices, and API‑driven platforms with a strong background in Go, PHP, Node.js, and Python. Adept at modernizing legacy systems, defining reference architectures, and leading cross‑functional engineering teams to implement innovative solutions that accelerate business outcomes.
 
 ## Skills
 
-- **Architecture &amp; Cloud**: Microservices • Event‑Driven Systems • REST • Domain‑Driven Design • CI/CD • Containers (Docker, Podman) • AWS • GCP • Back-end Architecture
-- **Leadership &amp; Delivery**: Technical Vision &amp; Roadmaps • Mentorship • Agile / Scrum • Cross‑Functional Collaboration • Product Development • Problem Solving • Communication
-- **Languages &amp; Frameworks**: Go • PHP (Laravel, Wordpress) • Python • Javascript (node.js, Vue.js, React) • HTML • CSS (SCSS)
-- **Databases &amp; Tools**: MySQL • Mongodb • Linux • Git
+- **Architecture & Cloud**: Microservices • Event‑Driven Systems • REST • Domain‑Driven Design • CI/CD • Containers (Docker, Podman) • AWS • GCP • Back-end Architecture
+- **Leadership & Delivery**: Technical Vision & Roadmaps • Mentorship • Agile / Scrum • Cross‑Functional Collaboration • Product Development • Problem Solving • Communication
+- **Languages & Frameworks**: Go • PHP (Laravel, Wordpress) • Python • Javascript (node.js, Vue.js, React) • HTML • CSS (SCSS)
+- **Databases & Tools**: MySQL • Mongodb • Linux • Git
 
 ## Work Experience
 
