@@ -26,7 +26,7 @@ September 2024 - present
 - Developed AI‑driven container hardening integration for DefectDojo to automate vulnerability remediation.
 - Contributed to AXIOM AI Delivery Framework
 
-Used: go, microservices, node, MySql, React, Docker
+Technologies: go, microservices, node, MySql, React, Docker
 
 **Principal Software Engineer** / [LenderHomePage](https://lenderhomepage.com)   
 August 2024 - September 2024
@@ -34,7 +34,7 @@ August 2024 - September 2024
 - Developed and maintained critical backend services for mortgage lending platform, ensuring high availability and data integrity.
 - Collaborated with cross-functional teams to integrate new features and optimize existing workflows.
 
-Used: Laravel, PHP, microservices, MySql
+Technologies: Laravel, PHP, microservices, MySql
 
 **Principal Software Engineer/Back-end Architect** / [GRIN](https://grin.co/)   
 August 2021 - May 2024
@@ -49,14 +49,14 @@ Principal Engineer and Architect at social media SaaS company
 - Interviewed prospective new hires
 - Expanded platform with multiple Vue components
 
-Used: Laravel, PHP, go, microservices, PHPUnit, MySql, mongodb, Vue
+Technologies: Laravel, PHP, go, microservices, PHPUnit, MySql, mongodb, Vue
 
 **Senior Web Developer** / [BubbleUp](https://www.bubbleup.net/)   
 February 2020 - July 2021
 
 Senior Developer for marketing firm with clients in multiple industries. Sites range from low traffic, to extremely high.
 
-Used: Yii, WordPress, PHP, MySQL, AWS, Drupal, custom sites
+Technologies: Yii, WordPress, PHP, MySQL, AWS, Drupal, custom sites
 
 **Project Manager/Tech Lead** / [Raven](https://www.raven.com/)   
 October 2017 - January 2020
@@ -69,7 +69,7 @@ Lead for API project. Developed Laravel-based API for document management servic
 - Mentored and encouraged junior developers
 - Ran weekly Scrum meetings
 
-Used: Laravel/Lumen, PHP, PHPUnit, MySQL, Google Cloud Platform, Google App Engine, Google Cloud SQL, mongodb, redis, Google Datastore, Google Cloud Storage
+Technologies: Laravel/Lumen, PHP, PHPUnit, MySQL, Google Cloud Platform, Google App Engine, Google Cloud SQL, mongodb, redis, Google Datastore, Google Cloud Storage
 
 **Senior Full-Stack Developer** / [Analyte Health](https://www.analytehealth.com/)   
 July 2016 - October 2017
@@ -80,21 +80,21 @@ Full-stack development for multiple websites in the health industry, including [
 - Developed secure applications, compliant with HIPAA regulations
 - Built frontend components in AngularJS and React
 
-Used: PHP, PHPUnit, MySQL, Laravel, Eloquent, Javascript, jQuery, AngularJS, React
+Technologies: PHP, PHPUnit, MySQL, Laravel, Eloquent, Javascript, jQuery, AngularJS, React
 
 **Bootcamp Instructor** / Trilogy Education in association with the University of Texas   
 October 2016 - May 2017
 
 Taught Full-stack coding bootcamp. Six month program to introduce students to basics of full-stack MERN development and computer science principles.
 
-Used: Eucation, HTML, CSS, Javascript, jQuery, APIs, AJAX, Node, Express, MySQL, sequelize, MongoDB, mongoose, PHP, Laravel, Python, React, React Native
+Technologies: Eucation, HTML, CSS, Javascript, jQuery, APIs, AJAX, Node, Express, MySQL, sequelize, MongoDB, mongoose, PHP, Laravel, Python, React, React Native
 
 **Back-end web developer** / [Server Monkey](https://servermonkey.com/)   
 November 2015 - July 2016
 
 Develop Magento-based eCommerce site
 
-Used: PHP, MySQL, Magento, XML, Javascript, jQuery
+Technologies: PHP, MySQL, Magento, XML, Javascript, jQuery
 
 **Back-end web developer** / Hubbard Radio   
 July 2010 - November 2015
@@ -113,7 +113,7 @@ Web developer (primarily focused on back-end) for two major news organizations: 
   - Wrote application to fetch data from various social media sites (Facebook, Twitter, Digg, etc.) in order to rank stories according to popularity.
   - Created front-end resources to display data.
 
-Used: PHP, WordPress, HTML, CSS, Javascript, jQuery, MySQL, Memcache
+Technologies: PHP, WordPress, HTML, CSS, Javascript, jQuery, MySQL, Memcache
 
 **Programmer** / [University of Texas -; Mechanical Engineering Department](https://www.me.utexas.edu/)   
 May 2008 - May 2010
@@ -133,7 +133,7 @@ Maintained website, wrote news stories, and oversaw a number of projects to impr
   - Created entire section of website for recruiting purposes.
   - Did extensive research.
 
-Used: PHP, XHTML, HTML Forms, Wordpress, CSS, Writing
+Technologies: PHP, XHTML, HTML Forms, Wordpress, CSS, Writing
 
 Selection of assorted freelance projects
 
