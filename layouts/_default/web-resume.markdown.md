@@ -38,7 +38,7 @@
 {{ printf "%s%s" $html "</ul>" | transform.HTMLToMarkdown | safeHTML }}
 
 {{ end -}}
-{{- with .tech }}Used: {{ . }}
+{{- with .tech }}Technologies: {{ . }}
 
 {{ end -}}
 

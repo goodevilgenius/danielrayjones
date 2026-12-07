@@ -21,7 +21,7 @@
         {{ with .res }}<ul class="results">
             {{ range . }}<li>{{ . | markdownify }}</li>{{ end }}
         </ul>{{ end }}
-        {{- with .tech}}<p class="tech">{{ . | markdownify }}</p>{{ end -}}
+        {{- with .tech}}<p class="tech"><span class="tech-label">Technologies:</span> {{ . | markdownify }}</p>{{ end -}}
     </li>
 {{ end }}
 </ul>

@@ -18,28 +18,30 @@
     </head>
 <body>
 
+    <main>
+
     <header>
     <h1>{{ $name }}</h1>
     {{ with .Params.Description }}<p>{{ . | markdownify }}</p>{{ end }}
     </header>
 
     {{ with .Resources.Get "sections/head-005-contact.md" }}
-    <aside id="{{ .Params.id }}" class="{{ .Params.class }}">
+    <section id="{{ .Params.id }}" class="{{ .Params.class }}">
         {{ .Content | replaceRE "[🏠📞📧🌐📍💼]" "" | replaceRE `\s{2,}` " " | safeHTML }}
-    </aside>
+    </section>
     {{ end }}
 
     {{ with .Resources.Get "sections/head-007-summary.md" }}
-    <aside id="{{ .Params.id }}" class="{{ .Params.class }}">
+    <section id="{{ .Params.id }}" class="{{ .Params.class }}">
         <h2>Professional Summary</h2>
         {{ .Content }}
-    </aside>
+    </section>
     {{ end }}
 
     {{ with .Resources.Get "sections/head-010-skills.md" }}
-    <aside id="{{ .Params.id }}" class="{{ .Params.class }}">
+    <section id="{{ .Params.id }}" class="{{ .Params.class }}">
         {{ .Content }}
-    </aside>
+    </section>
     {{ end }}
 
     {{ with .Resources.Get "data/jobs.yaml" }}
@@ -58,16 +60,18 @@
     {{ end }}
 
     {{ with .Resources.Get "sections/foot-015-edu.md" }}
-    <aside id="{{ .Params.id }}" class="{{ .Params.class }}">
+    <section id="{{ .Params.id }}" class="{{ .Params.class }}">
         {{ .Content }}
-    </aside>
+    </section>
     {{ end }}
 
     {{ with .Resources.Get "data/projects.toml" }}
-    <aside id="projects">
+    <section id="projects">
         {{ partial "projects.resume.html" . }}
-    </aside>
+    </section>
     {{ end }}
+
+    </main>
 
 </body>
 </html>
