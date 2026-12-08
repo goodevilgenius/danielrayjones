@@ -5,8 +5,19 @@ version: '3'
 vars:
   PORT: 3434
   SERVER: server.json
+  PDF: ./content/web/dan-jones-resume.pdf
+  PDFSOURCE: web/dan-jones-resume.html
 
 tasks:
+  hi:
+    cmd: echo 'Hello, {{.PDF}}'
+
+  hi2:
+    vars:
+      PDF: You
+    cmds:
+      - task: hi
+
   build:
     desc: Build site locally in public directory
     cmds:
@@ -19,6 +30,7 @@ tasks:
     cmds:
       - 'systemd-run --user --json=short --same-dir hugo server -p {{.PORT}} > {{.SERVER}}'
       - '[[ "$(systemctl --user show $(jq -r .unit < {{.SERVER}}) --property ActiveState --value)" == active ]]'
+
   kill:
     desc: Kills running services
     vars:
@@ -30,7 +42,15 @@ tasks:
 
   pdf:
     desc: 'Generates a resume PDF if there hugo server is already running on port {{.PORT}}. Run task serve to start server.'
-    cmd: 'chromium-browser --headless --no-sandbox --disable-gpu --no-pdf-header-footer --virtual-time-budget=8000 --print-to-pdf=./content/web/dan-jones-resume.pdf http://localhost:{{.PORT}}/web/dan-jones-resume.html'
+    cmd: 'chromium-browser --headless --no-sandbox --disable-gpu --no-pdf-header-footer --virtual-time-budget=8000 --print-to-pdf={{.PDF}} http://localhost:{{.PORT}}/{{.PDFSOURCE}}'
+
+  coverpdf:
+    desc: Generates a PDF of the page at /cover-letter/. There must first exist a page at content/cover-letter.md for it to work. The background server must already be running on {{.PORT}}
+    cmds:
+      - task: pdf
+        vars:
+          PDF: ./content/cover-letter.pdf
+          PDFSOURCE: cover-letter/
 
   genpdf:
     desc: Starts a hugo server, generates the resume PDF, and then kills the hugo server afterwards.
