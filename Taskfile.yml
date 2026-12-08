@@ -37,16 +37,18 @@ tasks:
     vars:
       TEMPS:
         sh: mktemp
+      TEMPP:
+        sh: shuf -i 49152-65535 -n 1
     cmds:
       - task: serve
         vars:
-          PORT: 64532
+          PORT: '{{.TEMPP}}'
           SERVER: '{{.TEMPS}}'
       - task: pdf
         vars:
-          PORT: 64532
+          PORT: '{{.TEMPP}}'
           SERVER: '{{.TEMPS}}'
       - task: kill
         vars:
-          PORT: 64532
+          PORT: '{{.TEMPP}}'
           SERVER: '{{.TEMPS}}'
