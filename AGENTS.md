@@ -22,6 +22,15 @@ When asked to optimize the resume, you should focus on the sections under `conte
 
 When asked to optimize the layout for ATS systems and job applications, you should focus on the print layout, `layouts/_default/web-resume.resume.html` and the partials under `layouts/_partials/`: `jobs.resume.html` and `projects.resume.html`.
 
+## Development Commands (Taskfile)
+This repo uses [Task](https://taskfile.dev) (`task`) with `Taskfile.yml` for common workflows.
+
+- `task build` — Build the site into `public/` (`hugo --cleanDestinationDir --destination public`).
+- `task serve` — Start a Hugo dev server via `systemd-run` on port `3434` and write service info to `server.json`.
+- `task kill` — Stop the Hugo server started by `task serve` and remove `server.json`.
+- `task pdf` — Generate the resume PDF at `content/web/dan-jones-resume.pdf` using headless Chromium. Requires the Hugo server to already be running on the configured port (default `3434`); run `task serve` first if needed.
+- `task genpdf` — One-shot PDF generation: starts a temporary Hugo server, generates the resume PDF, then stops the server.
+
 ## Git Commit Guidelines
 - **Format**: Prepend commit messages with a gitmoji emoji (see https://gitmoji.dev)
 - **Style**: Write detailed commit messages that explain what changed and why
