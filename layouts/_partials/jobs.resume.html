@@ -3,7 +3,7 @@
 
     <li id="{{ .id }}" class="job {{ .class }}">
         <p class="title">
-            {{- with .title }}<strong>{{ . }}</strong> / {{ end -}}
+            {{- with .title }}<strong>{{ . }}</strong> | {{ end -}}
             {{ with .url }}<a href="{{ . }}">{{ end }}{{ .name | markdownify }}{{ if .url }}</a>{{ end }}
             {{- if or .start .end}}<span class="work-dates">
             {{ with .start }}<span class="work-period"><time datetime="{{ .datetime }}">{{ .text }}</time>{{ end -}}

@@ -16,7 +16,7 @@
 {{ $.Content | transform.HTMLToMarkdown | safeHTML }}
 
 {{ range . -}}
-{{- with .title }}**{{ . }}** / {{ end -}}
+{{- with .title }}**{{ . }}** | {{ end -}}
 {{- if .url }}[{{ end -}}
 {{- .name | safeHTML -}}
 {{- with .url }}]({{ . }}){{ end }}{{- if or .start .end}}   

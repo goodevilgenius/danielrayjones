@@ -15,7 +15,7 @@
         + Architected migration of monolithic infrastructure to microservices, improving scalability and maintainability.
         + Mentored and led junior developers
         + Conducted pair programming, team learning sessions, and code reviews.
-    - Developed AI‑driven container hardening integration for DefectDojo to automate vulnerability remediation.
+    - Developed AI-driven container hardening integration for DefectDojo to automate vulnerability remediation.
     - >
       Developed AXIOM AI Delivery Framework
         + Built MCP servers giving end-user greater access to functionality directly from AI agent
@@ -54,7 +54,7 @@
     - Designed and led implementation of distributed microservices architecture in Go, enabling horizontal scalability and improved platform stability.
     - Implemented unit testing framework and CI automation, reducing defect rates and deployment time by 30%.
     - Recommended architectural strategies and supervised architectural changes using domain-driven design, leading to a 20% improvement in system performance and scalability.
-    - Conducted architectural reviews, supervised refactoring of core services, and introduced event‑driven integrations.
+    - Conducted architectural reviews, supervised refactoring of core services, and introduced event-driven integrations.
     - Mentored engineering staff and led training on modern development methodologies.
     - Interviewed prospective new hires
     - Expanded platform with multiple Vue components
@@ -172,7 +172,7 @@
 
 -
   id: ut
-  name: University of Texas -; Mechanical Engineering Department
+  name: University of Texas - Mechanical Engineering Department
   url: https://www.me.utexas.edu/
   title: Programmer
   start:
