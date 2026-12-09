@@ -20,7 +20,7 @@
       Developed AXIOM AI Delivery Framework
         + Built MCP servers giving end-user greater access to functionality directly from AI agent
         + Designed agent heartbeat functionality, allowing agent to proactively work on end user's behalf
-  tech: go, microservices, node, MySql, React, Docker, LLM, MCP
+  tech: Go, Microservices, Node.js, MySQL, React, TypeScript, Docker, LLM, MCP, DefectDojo
 
 -
   id: lhp
@@ -33,10 +33,11 @@
   end:
     datetime: 2024-09
     text: September 2024
+  headline: Principal Engineer for backend services powering a mortgage lending platform in a regulated financial environment.
   res:
     - Developed and maintained critical backend services for mortgage lending platform, ensuring high availability and data integrity.
     - Collaborated with cross-functional teams to integrate new features and optimize existing workflows.
-  tech: Laravel, PHP, microservices, MySql
+  tech: PHP, Laravel, Microservices, MySQL
 
 -
   id: grin
@@ -49,7 +50,7 @@
   end:
     datetime: 2024-05
     text: May 2024
-  headline: Principal Engineer and Architect at social media SaaS company
+  headline: Principal Engineer and Back-End Architect at a high-growth social media SaaS company.
   res:
     - Designed and led implementation of distributed microservices architecture in Go, enabling horizontal scalability and improved platform stability.
     - Implemented unit testing framework and CI automation, reducing defect rates and deployment time by 30%.
@@ -58,7 +59,7 @@
     - Mentored engineering staff and led training on modern development methodologies.
     - Interviewed prospective new hires
     - Expanded platform with multiple Vue components
-  tech: Laravel, PHP, go, microservices, PHPUnit, MySql, mongodb, Vue
+  tech: Go, PHP, Laravel, Microservices, PHPUnit, MySQL, MongoDB, Vue.js, TypeScript, Terraform, CI/CD
 
 -
   id: bu
@@ -92,7 +93,7 @@
     - Supervised team of five developers
     - Mentored and encouraged junior developers
     - Ran weekly Scrum meetings
-  tech: Laravel/Lumen, PHP, PHPUnit, MySQL, Google Cloud Platform, Google App Engine, Google Cloud SQL, mongodb, redis, Google Datastore, Google Cloud Storage
+  tech: Laravel, Lumen, PHP, PHPUnit, MySQL, Google Cloud Platform, MongoDB, Redis, Google Cloud SQL, Google Datastore
 
 -
   id: med
@@ -110,7 +111,7 @@
     - Spearheaded significant code refactor, leading to a 30% reduction in technical debt and improved maintainability.
     - Developed secure applications, compliant with HIPAA regulations
     - Built frontend components in AngularJS and React
-  tech: PHP, PHPUnit, MySQL, Laravel, Eloquent, Javascript, jQuery, AngularJS, React
+  tech: PHP, PHPUnit, MySQL, Laravel, Eloquent, JavaScript, jQuery, AngularJS, React
 
 -
   id: tri
@@ -123,7 +124,7 @@
     datetime: 2017-05
     text: May 2017
   headline: Taught Full-stack coding bootcamp. Six month program to introduce students to basics of full-stack MERN development and computer science principles.
-  tech: Eucation, HTML, CSS, Javascript, jQuery, APIs, AJAX, Node, Express, MySQL, sequelize, MongoDB, mongoose, PHP, Laravel, Python, React, React Native
+  tech: HTML, CSS, JavaScript, jQuery, Node.js, Express, MySQL, sequelize, MongoDB, mongoose, PHP, Laravel, Python, React, React Native
 
 -
   id: sm
@@ -136,8 +137,8 @@
   end:
     datetime: 2016-07
     text: July 2016
-  headline: Develop Magento-based eCommerce site
-  tech: PHP, MySQL, Magento, XML, Javascript, jQuery
+  headline: Developed a Magento-based eCommerce site.
+  tech: PHP, MySQL, Magento, XML, JavaScript, jQuery
 
 -
   id: hubb
@@ -151,7 +152,7 @@
     text: November 2015
   headline: >
     Web developer (primarily focused on back-end) for two major news organizations: [**WTOP**](https://wtop.com/) and [**Federal News Radio**](https://federalnewsradio.com/)
-  tech: PHP, WordPress, HTML, CSS, Javascript, jQuery, MySQL, Memcache
+  tech: PHP, WordPress, HTML, CSS, JavaScript, jQuery, MySQL, Memcache
   res:
     - >
       [*WTOP StormDesk Closings*](https://wtop.com/closings-and-delays/)
@@ -181,7 +182,7 @@
   end:
     datetime: 2010-05
     text: May 2010
-  tech: PHP, XHTML, HTML Forms, Wordpress, CSS, Writing
+  tech: PHP, XHTML, HTML Forms, WordPress, CSS, Writing
   headline: Maintained website, wrote news stories, and oversaw a number of projects to improve the website<span class="noprint">, including:</span>
   res:
     - >
