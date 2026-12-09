@@ -32,20 +32,22 @@ September 2024 - present
   - Built MCP servers giving end-user greater access to functionality directly from AI agent
   - Designed agent heartbeat functionality, allowing agent to proactively work on end user’s behalf
 
-Technologies: go, microservices, node, MySql, React, Docker, LLM, MCP
+Technologies: Go, Microservices, Node.js, MySQL, React, TypeScript, Docker, LLM, MCP, DefectDojo
 
 **Principal Software Engineer** | [LenderHomePage](https://lenderhomepage.com)   
 August 2024 - September 2024
 
+Principal Engineer for backend services powering a mortgage lending platform in a regulated financial environment.
+
 - Developed and maintained critical backend services for mortgage lending platform, ensuring high availability and data integrity.
 - Collaborated with cross-functional teams to integrate new features and optimize existing workflows.
 
-Technologies: Laravel, PHP, microservices, MySql
+Technologies: PHP, Laravel, Microservices, MySQL
 
 **Principal Software Engineer/Back-end Architect** | [GRIN](https://grin.co/)   
 August 2021 - May 2024
 
-Principal Engineer and Architect at social media SaaS company
+Principal Engineer and Back-End Architect at a high-growth social media SaaS company.
 
 - Designed and led implementation of distributed microservices architecture in Go, enabling horizontal scalability and improved platform stability.
 - Implemented unit testing framework and CI automation, reducing defect rates and deployment time by 30%.
@@ -55,7 +57,7 @@ Principal Engineer and Architect at social media SaaS company
 - Interviewed prospective new hires
 - Expanded platform with multiple Vue components
 
-Technologies: Laravel, PHP, go, microservices, PHPUnit, MySql, mongodb, Vue
+Technologies: Go, PHP, Laravel, Microservices, PHPUnit, MySQL, MongoDB, Vue.js, TypeScript, Terraform, CI/CD
 
 **Senior Web Developer** | [BubbleUp](https://www.bubbleup.net/)   
 February 2020 - July 2021
@@ -75,7 +77,7 @@ Lead for API project. Developed Laravel-based API for document management servic
 - Mentored and encouraged junior developers
 - Ran weekly Scrum meetings
 
-Technologies: Laravel/Lumen, PHP, PHPUnit, MySQL, Google Cloud Platform, Google App Engine, Google Cloud SQL, mongodb, redis, Google Datastore, Google Cloud Storage
+Technologies: Laravel, Lumen, PHP, PHPUnit, MySQL, Google Cloud Platform, MongoDB, Redis, Google Cloud SQL, Google Datastore
 
 **Senior Full-Stack Developer** | [Analyte Health](https://www.analytehealth.com/)   
 July 2016 - October 2017
@@ -86,21 +88,21 @@ Full-stack development for multiple websites in the health industry, including [
 - Developed secure applications, compliant with HIPAA regulations
 - Built frontend components in AngularJS and React
 
-Technologies: PHP, PHPUnit, MySQL, Laravel, Eloquent, Javascript, jQuery, AngularJS, React
+Technologies: PHP, PHPUnit, MySQL, Laravel, Eloquent, JavaScript, jQuery, AngularJS, React
 
 **Bootcamp Instructor** | Trilogy Education in association with the University of Texas   
 October 2016 - May 2017
 
 Taught Full-stack coding bootcamp. Six month program to introduce students to basics of full-stack MERN development and computer science principles.
 
-Technologies: Eucation, HTML, CSS, Javascript, jQuery, APIs, AJAX, Node, Express, MySQL, sequelize, MongoDB, mongoose, PHP, Laravel, Python, React, React Native
+Technologies: HTML, CSS, JavaScript, jQuery, Node.js, Express, MySQL, sequelize, MongoDB, mongoose, PHP, Laravel, Python, React, React Native
 
 **Back-end web developer** | [Server Monkey](https://servermonkey.com/)   
 November 2015 - July 2016
 
-Develop Magento-based eCommerce site
+Developed a Magento-based eCommerce site.
 
-Technologies: PHP, MySQL, Magento, XML, Javascript, jQuery
+Technologies: PHP, MySQL, Magento, XML, JavaScript, jQuery
 
 **Back-end web developer** | Hubbard Radio   
 July 2010 - November 2015
@@ -119,7 +121,7 @@ Web developer (primarily focused on back-end) for two major news organizations: 
   - Wrote application to fetch data from various social media sites (Facebook, Twitter, Digg, etc.) in order to rank stories according to popularity.
   - Created front-end resources to display data.
 
-Technologies: PHP, WordPress, HTML, CSS, Javascript, jQuery, MySQL, Memcache
+Technologies: PHP, WordPress, HTML, CSS, JavaScript, jQuery, MySQL, Memcache
 
 **Programmer** | [University of Texas - Mechanical Engineering Department](https://www.me.utexas.edu/)   
 May 2008 - May 2010
@@ -139,7 +141,7 @@ Maintained website, wrote news stories, and oversaw a number of projects to impr
   - Created entire section of website for recruiting purposes.
   - Did extensive research.
 
-Technologies: PHP, XHTML, HTML Forms, Wordpress, CSS, Writing
+Technologies: PHP, XHTML, HTML Forms, WordPress, CSS, Writing
 
 Selection of assorted freelance projects
 
