@@ -7,16 +7,57 @@ vars:
   SERVER: server.json
   PDF: ./content/web/dan-jones-resume.pdf
   PDFSOURCE: web/dan-jones-resume.html
+  JOBSC: |
+    STATUS=${1:-submitted}
+    STATUS=$(echo "$STATUS" | tr A-Z a-z | tr " " -)
+    DAY=${2:-now}
+    DAY=$(date -d "$DAY" +%Y-%m-%d)
+    BR=$(git rev-parse --abbrev-ref HEAD)
+    CO=$(echo "$BR" | sed -En "s|^jobs/[a-z0-9-]+/([a-z0-9-]+)/.*|\1|p")
+    JOB=$(echo "$BR" | sed -En "s|^jobs/[a-z0-9-]+/[a-z0-9-]+/([a-z0-9-]+)/?.*|\1|p")
+    if [[ -z "$CO" ]]; then
+        echo "Unable to parse company from $BR" >&2
+        exit 1
+    fi
+    if [[ -z "$JOB" ]]; then
+        echo "Unable to parse job from $BR" >&2
+        exit 1
+    fi
+    git branch -m "jobs/${STATUS}/${CO}/${JOB}/${DAY}"
 
 tasks:
-  hi:
-    cmd: echo 'Hello, {{.PDF}}'
+  job:start:
+    desc: Create a new branch for the given job
+    summary: |
+      Creates a new branch, based on current prod, for a new job.
 
-  hi2:
-    vars:
-      PDF: You
+      The first argument should be the company, and the second should be the job name.
+      E.g., `task job:start -- Google "Senior Engineer"` will create a new branch called jobs/in-prog/google/senior-engineer
+    silent: true
+    cmd: >-
+      echo 'git checkout -b jobs/in-prog/$(echo "$1" | tr A-Z a-z | tr " " -)/$(echo "$2" | tr A-Z a-z | tr " " -) prod' | bash -s {{.CLI_ARGS}}
+
+  job:status:*:
+    desc: Mark a job as a particular status
+    summary: |
+      Renames the current branch, changing the second component to the given status, and
+      appending (or replacing) the current day.
+
+      E.g., `task job:status:dropped`, if the current branch is called
+      "jobs/waiting/spacely-sprockets/sprocket-designer", will rename it to
+      "jobs/dropped/spacely-sprockets/sprocket-designer/2065-03-28"
+    silent: true
+    cmd: echo '{{.JOBSC}}' | bash -s {{index .MATCH 0}} {{.CLI_ARGS}}
+
+  job:submit:
+    desc: Mark a job as submitted
     cmds:
-      - task: hi
+      - task: job:status:submitted
+
+  job:wait:
+    desc: Mark a job as waiting
+    cmds:
+      - task: job:status:waiting
 
   build:
     desc: Build site locally in public directory
