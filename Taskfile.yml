@@ -12,7 +12,7 @@ vars:
     STATUS=$(echo "$STATUS" | tr A-Z a-z | tr " " -)
     DAY=${2:-now}
     DAY=$(date -d "$DAY" +%Y-%m-%d)
-    BR=$(git rev-parse --abbrev-ref HEAD)
+    BR=${3:-$(git rev-parse --abbrev-ref HEAD)}
     CO=$(echo "$BR" | sed -En "s|^jobs/[a-z0-9-]+/([a-z0-9-]+)/.*|\1|p")
     JOB=$(echo "$BR" | sed -En "s|^jobs/[a-z0-9-]+/[a-z0-9-]+/([a-z0-9-]+)/?.*|\1|p")
     if [[ -z "$CO" ]]; then
@@ -23,7 +23,7 @@ vars:
         echo "Unable to parse job from $BR" >&2
         exit 1
     fi
-    git branch -m "jobs/${STATUS}/${CO}/${JOB}/${DAY}"
+    git branch -m "$BR" "jobs/${STATUS}/${CO}/${JOB}/${DAY}"
 
 tasks:
   job:start:
