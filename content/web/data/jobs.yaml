@@ -86,7 +86,7 @@
   end:
     datetime: 2020-01
     text: January 2020
-  headline: Lead for API project. Developed Laravel-based API for document management service.
+  headline: Tech Lead for a Laravel-based API for a document management service on Google Cloud Platform, handling complex document workflows.
   res:
     - Partner with CEO to develop technical vision
     - Articulate vision to stakeholders
@@ -106,12 +106,12 @@
   end:
     datetime: 2017-10
     text: October 2017
-  headline: Full-stack development for multiple websites in the health industry, including [STDCheck](https://www.stdcheck.com/), [HealthLabs](https://www.healthlabs.com), [UTI Treatment](https://www.utitreatment.com/).
+  headline: Senior Full-Stack Developer for secure, HIPAA-compliant healthcare platforms in a regulated health industry, including [STDCheck](https://www.stdcheck.com/), [HealthLabs](https://www.healthlabs.com), and [UTI Treatment](https://www.utitreatment.com/).
   res:
     - Spearheaded significant code refactor, leading to a 30% reduction in technical debt and improved maintainability.
     - Developed secure applications, compliant with HIPAA regulations
     - Built frontend components in AngularJS and React
-  tech: PHP, PHPUnit, MySQL, Laravel, Eloquent, JavaScript, jQuery, AngularJS, React
+  tech: PHP, PHPUnit, Unit Testing, MySQL, Laravel, Eloquent, JavaScript, jQuery, AngularJS, React
 
 -
   id: tri
