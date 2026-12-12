@@ -120,7 +120,7 @@ header {
                 break-after: avoid;
                 page-break-after: avoid;
                 .work-dates {
-                    float: right;
+                    white-space: nowrap;
                 }
             }
             .tech {
