@@ -7,7 +7,7 @@
     datetime: 2024-09
     text: September 2024
   end:
-    text: present
+    text: Present
   res:
     - Interviewed prospective hires
     - >
@@ -35,15 +35,15 @@
     text: September 2024
   headline: Principal Engineer for backend services powering a mortgage lending platform in a regulated financial environment.
   res:
-    - Developed and maintained critical backend services for mortgage lending platform, ensuring high availability and data integrity.
+    - Developed and maintained critical backend services for a mortgage lending platform, ensuring high availability and data integrity.
     - Collaborated with cross-functional teams to integrate new features and optimize existing workflows.
-  tech: PHP, Laravel, Microservices, MySQL
+  tech: PHP, Laravel, Microservices, REST APIs, MySQL
 
 -
   id: grin
   name: GRIN
   url: https://grin.co/
-  title: Principal Software Engineer/Back-end Architect
+  title: Principal Software Engineer / Back-end Architect
   start:
     datetime: 2021-08
     text: August 2021
@@ -73,13 +73,13 @@
     datetime: 2021-07
     text: July 2021
   headline: Senior Developer for marketing firm with clients in multiple industries. Sites range from low traffic, to extremely high.
-  tech: Yii, WordPress, PHP, MySQL, AWS, Drupal, custom sites
+  tech: PHP, WordPress, Drupal, Yii, JavaScript, MySQL, AWS
 
 -
   id: raven
   name: Raven
   url: https://www.raven.com/
-  title: Project Manager/Tech Lead
+  title: Project Manager / Tech Lead
   start:
     datetime: 2017-10
     text: October 2017
@@ -123,27 +123,27 @@
   end:
     datetime: 2017-05
     text: May 2017
-  headline: Taught Full-stack coding bootcamp. Six month program to introduce students to basics of full-stack MERN development and computer science principles.
-  tech: HTML, CSS, JavaScript, jQuery, Node.js, Express, MySQL, sequelize, MongoDB, mongoose, PHP, Laravel, Python, React, React Native
+  headline: Taught a six-month full-stack coding bootcamp introducing students to full-stack MERN development, React Native, and computer science principles.
+  tech: HTML, CSS, JavaScript, React, React Native, Node.js, Express, MongoDB, MySQL, PHP, Laravel, Python
 
 -
   id: sm
   name: Server Monkey
   url: https://servermonkey.com/
-  title: Back-end web developer
+  title: Back-End Web Developer
   start:
     datetime: 2015-11
     text: November 2015
   end:
     datetime: 2016-07
     text: July 2016
-  headline: Developed a Magento-based eCommerce site.
+  headline: Developed a Magento-based eCommerce website.
   tech: PHP, MySQL, Magento, XML, JavaScript, jQuery
 
 -
   id: hubb
   name: Hubbard Radio
-  title: Back-end web developer
+  title: Back-End Web Developer
   start:
     datetime: 2010-07
     text: July 2010
@@ -152,7 +152,7 @@
     text: November 2015
   headline: >
     Web developer (primarily focused on back-end) for two major news organizations: [**WTOP**](https://wtop.com/) and [**Federal News Radio**](https://federalnewsradio.com/)
-  tech: PHP, WordPress, HTML, CSS, JavaScript, jQuery, MySQL, Memcache
+  tech: PHP, WordPress, HTML, CSS, JavaScript, jQuery, MySQL, Memcache, Third-Party APIs
   res:
     - >
       [*WTOP StormDesk Closings*](https://wtop.com/closings-and-delays/)
@@ -182,8 +182,8 @@
   end:
     datetime: 2010-05
     text: May 2010
-  tech: PHP, XHTML, HTML Forms, WordPress, CSS, Writing
   headline: Maintained website, wrote news stories, and oversaw a number of projects to improve the website<span class="noprint">, including:</span>
+  tech: PHP, MySQL, WordPress, HTML, CSS, JavaScript
   res:
     - >
         [*Senior Design Projects Database*](https://web.archive.org/web/20090326150754/https://www.me.utexas.edu/sdp/previousprojects.php)

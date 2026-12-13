@@ -10,14 +10,14 @@ desc = "Go CLI app for transforming a folder of music videos and music files, wi
 slug = "sled"
 name = "sled"
 url = "https://codeberg.org/danjones000/sled"
-desc = "Incredibly simple service locator for go, using context and generics"
+desc = "Simple service locator for Go using context and generics, providing shared application services for backend platforms."
 
 [[projects]]
 
 slug = "ezcache"
 name = "ezcache"
 url = "https://pkg.go.dev/codeberg.org/danjones000/ezcache"
-desc = "Dead simple in-memory caching library for Go, designed to improve application performance by reducing database load and API calls."
+desc = "In-memory caching library for Go, reducing database load and API calls to improve application performance and scalability."
 
 [[projects]]
 
@@ -31,14 +31,21 @@ desc = "Go library for random filename generation, useful for creating unique id
 slug = "gin-error-handler"
 name = "gin error handler"
 url = "https://pkg.go.dev/codeberg.org/danjones000/gin-error-handler"
-desc = "A middleware for Go Gin framework and wrapper functions to make handling errors easier and more idiomatic, improving API robustness."
+desc = "Middleware and wrapper functions for the Go Gin framework that make handling HTTP API errors easier and more idiomatic, improving API robustness."
 
 [[projects]]
 
 slug = "responsable"
 name = "Responsable Errors"
 url = "https://pkg.go.dev/codeberg.org/danjones000/responsable-errors"
-desc = "A small Go library that provides errors that can be more useful in the context of a web app. The heart of gin error handler, it enables structured and user-friendly error responses."
+desc = "Go library for structured, user-friendly error responses in web applications, providing the foundation for the gin error handler."
+
+[[projects]]
+
+slug = "my-log"
+name = "my-log"
+url = "https://codeberg.org/danjones000/my-log/"
+desc = "Rewrite of droplogger in Go for automated personal data collection and logging, aiming for improved performance and maintainability."
 
 [[projects]]
 
@@ -46,13 +53,6 @@ slug = "droplogger"
 name = "droplogger"
 url = "https://gitlab.com/danjones000/droplogger"
 desc = "Python logging application especially suited for life-logging with IFTTT and Dropbox, providing automated personal data collection."
-
-[[projects]]
-
-slug = "my-log"
-name = "my-log"
-url = "https://codeberg.org/danjones000/my-log/"
-desc = "A work-in-progress complete rewrite of droplogger in Go, aiming for improved performance and maintainability."
 
 [[projects]]
 
@@ -66,11 +66,11 @@ desc = "PHP debugging library that makes it easy to inspect private properties a
 slug = "go-status"
 name = "http go status"
 url = "https://codeberg.org/danjones000/http-go-status"
-desc = "Super simple web server that just returns the HTTP status you ask for, useful for testing and debugging HTTP client behavior."
+desc = "Simple web server that returns a configurable HTTP status code, useful for testing and debugging HTTP client behavior."
 
 [[projects]]
 
 slug = "ffmpeg-mappable-media"
 name = "Mappable Media for PHP-FFMPEG"
 url = "https://codeberg.org/danjones000/ffmpeg-mappable-media"
-desc = "An extension for PHP-FFMPeg to more easily handle ffmpeg streams"
+desc = "An extension for PHP-FFMPEG to more easily handle ffmpeg streams"
