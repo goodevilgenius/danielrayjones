@@ -59,15 +59,15 @@
     {{ errorf "Unable to read jobs" }}
     {{ end }}
 
-    {{ with .Resources.Get "sections/foot-015-edu.md" }}
-    <section id="{{ .Params.id }}" class="{{ .Params.class }}">
-        {{ .Content }}
-    </section>
-    {{ end }}
-
     {{ with .Resources.Get "data/projects.toml" }}
     <section id="projects">
         {{ partial "projects.resume.html" . }}
+    </section>
+    {{ end }}
+
+    {{ with .Resources.Get "sections/foot-015-edu.md" }}
+    <section id="{{ .Params.id }}" class="{{ .Params.class }}">
+        {{ .Content }}
     </section>
     {{ end }}
 

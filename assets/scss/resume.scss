@@ -116,7 +116,9 @@ header {
     ul.history {
         li.job {
             page-break-inside: avoid;
-            p.title {
+            h3.title {
+                font-weight: 400;
+                margin: 0 0 0.2em;
                 break-after: avoid;
                 page-break-after: avoid;
                 .work-dates {
