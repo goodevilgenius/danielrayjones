@@ -60,9 +60,13 @@ if [[ -z "$URL" ]]; then
     read -p "url? " URL
 fi
 
+slugify() {
+    echo "$1" | tr A-Z a-z | tr " " - | sed -E -e 's/[^a-z0-9-]+/-/g' -e 's/^-+//' -e 's/-+$//' -e 's/-+/-/g'
+}
+
 COMMIT+="$JOB at $CO"
-CO="$(echo "$CO" | tr A-Z a-z | tr " " -)"
-JOB="$(echo "$JOB" | tr A-Z a-z | tr " " -)"
+CO="$(slugify "$CO")"
+JOB="$(slugify "$JOB")"
 git checkout -b "jobs/in-prog/${CO}/${JOB}" prod
 
 if [[ -z "$URL" ]]; then
