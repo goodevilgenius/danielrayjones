@@ -114,10 +114,29 @@ header {
 
 #workhistory {
     ul.history {
+        margin: 0;
+        padding: 0;
+        list-style: none;
         li.job {
             page-break-inside: avoid;
+            margin-bottom: 0.55em;
+            .headline, .tech {
+                margin: 0.15em 0;
+            }
+            .results {
+                margin: 0.15em 0 0.15em 1.4em;
+                padding: 0;
+                li {
+                    margin: 0.1em 0;
+                }
+            }
             h3.title {
                 font-weight: 400;
+                margin: 0 0 0.1em;
+                break-after: avoid;
+                page-break-after: avoid;
+            }
+            .job-meta {
                 margin: 0 0 0.2em;
                 break-after: avoid;
                 page-break-after: avoid;

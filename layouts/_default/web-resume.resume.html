@@ -6,6 +6,7 @@
         {{- $name := .Params.post_title | default .Title | replaceRE "[^\x00-\x7F]" "" | strings.TrimSpace }}
         <title>{{ $name }} - {{ with .Params.Description }}{{ . | markdownify }}{{ end }}</title>
         <meta name="description" content="{{ $name }}, {{ with .Params.Description }}{{ . | markdownify }}{{ end }}"/>
+        <meta name="author" content="{{ $name }}"/>
 
         <link rel="preconnect" href="https://fonts.googleapis.com"/>
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
