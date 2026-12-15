@@ -36,6 +36,12 @@ figure {
     }
 }
 
+#workhistory {
+    .results {
+        p { margin: 0; }
+    }
+}
+
 #projects > .projects {
     @media print {
         display: grid;

@@ -62,13 +62,6 @@ header {
     }
 }
 
-#workhistory {
-    & > ul {
-        & > li:last-child {
-            display: none;
-        }
-    }
-}
 
 #contact p {
     font-size: 10pt;
@@ -113,6 +106,14 @@ header {
 }
 
 #workhistory {
+    & > ul {
+        & > li:last-child {
+            display: none;
+        }
+    }
+    .results {
+        p { margin: 0; }
+    }
     ul.history {
         li.job {
             page-break-inside: avoid;

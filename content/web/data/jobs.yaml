@@ -8,19 +8,25 @@
     text: September 2024
   end:
     text: Present
+  headline: Senior Engineer/Consultant delivering enterprise software for multiple government and commercial clients.
   res:
-    - Interviewed prospective hires
     - >
-      Senior Engineer on the US Air Force [Platform One](https://p1.dso.mil/) Vulnerability Assessment Tracker
+      **U.S. Air Force [Platform One](https://p1.dso.mil/) — Vulnerability Assessment Tracker:**
         + Architected migration of monolithic infrastructure to microservices, improving scalability and maintainability.
         + Mentored and led junior developers
         + Conducted pair programming, team learning sessions, and code reviews.
-    - Developed AI-driven container hardening integration for DefectDojo to automate vulnerability remediation.
     - >
-      Developed AXIOM AI Delivery Framework
-        + Built MCP servers giving end-user greater access to functionality directly from AI agent
-        + Designed agent heartbeat functionality, allowing agent to proactively work on end user's behalf
-  tech: Go, Microservices, Node.js, MySQL, React, TypeScript, Docker, LLM, MCP, DefectDojo
+      **Internal Oteemo project — AI-driven container hardening for DefectDojo:** Developed integration automating vulnerability remediation.
+    - >
+      **Internal Oteemo project — AXIOM AI Delivery Framework:**
+        + Built MCP servers giving end users greater access to functionality directly from AI agents
+        + Designed agent heartbeat functionality, allowing agents to proactively work on end users' behalf
+    - >
+      **McKinsey & Company — Senior Architect (project role):**
+        + Architected greenfield inventory project
+        + Expanded existing AI-powered legal drafting software, making it more modular
+    - Interviewed prospective hires
+  tech: Go, Microservices, Node.js, MySQL, React, TypeScript, Docker, LLM, AI Agents, Model Context Protocol (MCP), DefectDojo
 
 -
   id: lhp
