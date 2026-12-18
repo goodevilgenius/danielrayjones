@@ -42,14 +42,14 @@ tasks:
   build:
     desc: Build site locally in public directory
     cmds:
-      - hugo --cleanDestinationDir --destination public
+      - hugo --cleanDestinationDir --destination public {{.CLI_ARGS}}
 
   serve:
     desc: "Runs a hugo server through systemd-run, and writes the service name to {{.SERVER}}"
     generates:
       - "server.json"
     cmds:
-      - 'systemd-run --user --json=short --same-dir hugo server -p {{.PORT}} > {{.SERVER}}'
+      - 'systemd-run --user --json=short --same-dir hugo server --buildDrafts -p {{.PORT}} > {{.SERVER}}'
       - '[[ "$(systemctl --user show $(jq -r .unit < {{.SERVER}}) --property ActiveState --value)" == active ]]'
 
   kill:

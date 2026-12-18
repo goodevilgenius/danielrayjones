@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1"/>
+        <title>{{ .Title }} - {{ .Site.Title }}</title>
+        {{ with .Description }}<meta name="description" content="{{ . }}"/>{{ end }}
+        <meta name="author" content="Dan Jones"/>
+        <meta name="robots" content="noindex"/>
+        {{ $options := (dict "targetPath" "cover-letter.css" "outputStyle" "compressed" "enableSourceMap" true) -}}
+        {{- $style := resources.Get "scss/cover-letter.scss" | css.Sass $options | resources.Fingerprint -}}
+        <link rel="stylesheet" href="{{ $style.RelPermalink }}" integrity="{{ $style.Data.Integrity }}"/>
+    </head>
+<body>
+
+    <main class="cover-letter">
+        {{ .Content }}
+    </main>
+
+</body>
+</html>

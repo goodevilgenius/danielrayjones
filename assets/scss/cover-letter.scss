@@ -1,0 +1,143 @@
+// Cover letter — prints as a standard one-page business letter:
+// US Letter, 1in margins, 12pt serif, black on white, no site chrome
+// (layouts/_default/cover-letter.html renders no header/footer/menu).
+
+@page {
+    size: Letter;
+    margin: 1in;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #e8e8e8;
+    padding: 2em 1em;
+}
+
+.cover-letter {
+    font-family: Georgia, "Times New Roman", "Liberation Serif", Times, serif;
+    font-size: 12pt;
+    line-height: 1.4;
+    color: #000;
+    background: #fff;
+    text-align: left;
+
+    // On screen, simulate the printed sheet.
+    max-width: 8.5in;
+    min-height: 11in;
+    margin: 0 auto;
+    padding: 1in;
+    box-shadow: 0 1px 8px rgba(0, 0, 0, 0.35);
+
+    a {
+        color: inherit;
+        text-decoration: none;
+    }
+
+    p {
+        margin: 0 0 1em;
+        orphans: 3;
+        widows: 3;
+    }
+
+    .sender {
+        text-align: center;
+        border-bottom: 1pt solid #000;
+        padding-bottom: 0.75em;
+        break-inside: avoid;
+        page-break-inside: avoid;
+
+        h1 {
+            font-size: 22pt;
+            font-weight: bold;
+            line-height: 1.2;
+            margin: 0 0 0.2em;
+        }
+
+        .sender-contact {
+            font-size: 10pt;
+            line-height: 1.6;
+            margin: 0;
+        }
+    }
+
+    .date {
+        margin: 1.25em 0;
+    }
+
+    .recipient {
+        font-style: normal;
+        line-height: 1.4;
+        margin: 0 0 1.25em;
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+
+    .subject {
+        margin: 0 0 1.25em;
+        break-after: avoid;
+        page-break-after: avoid;
+    }
+
+    .greeting {
+        margin: 0 0 1em;
+        break-after: avoid;
+        page-break-after: avoid;
+    }
+
+    .closing {
+        margin: 1.25em 0 0;
+        break-inside: avoid;
+        page-break-inside: avoid;
+        break-after: avoid;
+        page-break-after: avoid;
+    }
+
+    .signature {
+        height: 2em;
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+
+    .sign-off {
+        margin: 0;
+        line-height: 1.4;
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+
+    .sign-off-contact {
+        font-size: 10pt;
+    }
+
+    .noprint {
+        display: none;
+    }
+}
+
+@media print {
+    html,
+    body {
+        background: #fff;
+        padding: 0;
+    }
+
+    .cover-letter {
+        // @page margins provide the 1in margins; no extra sheet padding.
+        max-width: none;
+        min-height: 0;
+        margin: 0;
+        padding: 0;
+        box-shadow: none;
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+    }
+}
