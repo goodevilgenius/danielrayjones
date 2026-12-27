@@ -7,6 +7,27 @@ declare JOB=""
 declare URL=""
 declare LI_URL=""
 declare COMMIT="📖 Add job description for "
+declare BRANCH=""
+declare WORKTREE=""
+declare DESCFILE=""
+declare BRANCH_CREATED=false
+declare COMMITTED=false
+
+cleanup() {
+    if [[ -n "$WORKTREE" ]]; then
+        git worktree remove --force "$WORKTREE" 2>/dev/null || rm -rf "$WORKTREE"
+        git worktree prune 2>/dev/null || true
+    fi
+    if [[ "$BRANCH_CREATED" == true && "$COMMITTED" != true ]]; then
+        git branch -D "$BRANCH" 2>/dev/null || true
+    fi
+    if [[ -n "$DESCFILE" ]]; then
+        rm -f "$DESCFILE"
+    fi
+}
+trap cleanup EXIT
+trap 'exit 130' INT
+trap 'exit 143' TERM
 
 fnc=set_co
 
@@ -67,32 +88,38 @@ slugify() {
 COMMIT+="$JOB at $CO"
 CO="$(slugify "$CO")"
 JOB="$(slugify "$JOB")"
-git checkout -b "jobs/in-prog/${CO}/${JOB}" prod
+BRANCH="jobs/in-prog/${CO}/${JOB}"
 
 if [[ -z "$URL" ]]; then
     echo "Missing url" >&2
     exit 1
 fi
 
-echo "$URL" > job.url
-git add job.url
-
-if [[ -n "$LI_URL" ]]; then
-    echo "$LI_URL" > job.li.url
-    git add job.li.url
-fi
-
 echo "Recording job description"
-declare TMP=$(mktemp)
-cat > $TMP
+DESCFILE="$(mktemp)"
+cat > "$DESCFILE"
 
-if (( $(wc -c < $TMP) == 0 )); then
+if (( $(wc -c < "$DESCFILE") == 0 )); then
     echo "Missing job description" >&2
     exit 1
 fi
 
-cat $TMP > job-description.txt
-git add job-description.txt
-rm $TMP
+WORKTREE="$(mktemp -d "${TMPDIR:-/tmp}/danielrayjones-job-start.XXXXXX")"
+git worktree add -b "$BRANCH" "$WORKTREE" prod
+BRANCH_CREATED=true
 
-git commit -m "$COMMIT"
+echo "$URL" > "$WORKTREE/job.url"
+git -C "$WORKTREE" add job.url
+
+if [[ -n "$LI_URL" ]]; then
+    echo "$LI_URL" > "$WORKTREE/job.li.url"
+    git -C "$WORKTREE" add job.li.url
+fi
+
+cat "$DESCFILE" > "$WORKTREE/job-description.txt"
+git -C "$WORKTREE" add job-description.txt
+
+git -C "$WORKTREE" commit -m "$COMMIT"
+COMMITTED=true
+
+echo "Created $BRANCH branch (temporary worktree removed)"
