@@ -8,7 +8,7 @@ draft = true
 <header class="sender">
 <h1>Dan Jones</h1>
 <p class="sender-contact">
-Fort Bend, TX 77069 · <a href="tel:+17043261626">+1 (704) 326-1626</a> · <a href="mailto:dan@danielrayjones.com">dan@danielrayjones.com</a><br />
+Fort Bend, TX 77469 · <a href="tel:+17043261626">+1 (704) 326-1626</a> · <a href="mailto:dan@danielrayjones.com">dan@danielrayjones.com</a><br />
 <a href="https://www.linkedin.com/in/danjones000/">linkedin.com/in/danjones000</a> · <a href="https://danielrayjones.com/">danielrayjones.com</a> · <a href="https://github.com/goodevilgenius">github.com/goodevilgenius</a>
 </p>
 </header>
