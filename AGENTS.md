@@ -29,6 +29,8 @@ This repo uses [Task](https://taskfile.dev) (`task`) with `Taskfile.yml` for com
 - `task serve` — Start a Hugo dev server via `systemd-run` on port `3434` and write service info to `server.json`.
 - `task kill` — Stop the Hugo server started by `task serve` and remove `server.json`.
 - `task pdf` — Generate the resume PDF at `content/web/dan-jones-resume.pdf` using headless Chromium. Requires the Hugo server to already be running on the configured port (default `3434`); run `task serve` first if needed.
+- `task info` — Print general info for the resume PDF at `content/web/dan-jones-resume.pdf` via `pdfinfo` (Poppler), including the number of pages and page size. Requires the PDF to already exist (run `task pdf` or `task genpdf` first); no server needed.
+- `task text` — Print a plain-text version of the resume PDF (`pdftotext -layout` on `content/web/dan-jones-resume.pdf`), with the page number prefixed at the beginning of each line (e.g. `2: ...`). Handy for checking what a PDF/ATS parser will extract, and for seeing which content lands on which page. Requires the PDF to already exist; no server needed.
 - `task genpdf` — One-shot PDF generation: starts a temporary Hugo server, generates the resume PDF, then stops the server.
 
 ## Git Commit Guidelines

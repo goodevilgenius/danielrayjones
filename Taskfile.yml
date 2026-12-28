@@ -65,6 +65,15 @@ tasks:
     desc: 'Generates a resume PDF if there hugo server is already running on port {{.PORT}}. Run task serve to start server.'
     cmd: 'chromium-browser --headless --no-sandbox --disable-gpu --no-pdf-header-footer --virtual-time-budget=8000 --print-to-pdf={{.PDF}} http://localhost:{{.PORT}}/{{.PDFSOURCE}}'
 
+  info:
+    desc: Prints general info for {{.PDF}}, including the number of pages
+    cmd: pdfinfo {{.PDF}}
+
+  text:
+    desc: Prints a plain-text version of {{.PDF}}, with the page number at the beginning of each line.
+    cmd: >
+      pdftotext -layout {{.PDF}} - | awk 'BEGIN{p=1} /\f/{p++} {print p": "$0}'
+
   coverpdf:
     desc: Generates a PDF of the page at /cover-letter/. There must first exist a page at content/cover-letter.md for it to work. The background server must already be running on {{.PORT}}
     cmds:
