@@ -22,6 +22,8 @@ When asked to optimize the resume, you should focus on the sections under `conte
 
 When asked to optimize the layout for ATS systems and job applications, you should focus on the print layout, `layouts/_default/web-resume.resume.html` and the partials under `layouts/_partials/`: `jobs.resume.html` and `projects.resume.html`.
 
+**Resume length:** When updating the resume, ensure the resulting resume PDF is no more than four pages (check with `task info` after generating it with `task pdf`/`task genpdf`). An overly verbose professional summary can push the Work Experience section onto the second page, so shortening the summary (`content/web/sections/head-007-summary.md`) by a bit can often decrease the page count. The next step in shortening the page count is compressing older jobs in `content/web/data/jobs.yaml` by removing less relevant information.
+
 ## Development Commands (Taskfile)
 This repo uses [Task](https://taskfile.dev) (`task`) with `Taskfile.yml` for common workflows.
 
