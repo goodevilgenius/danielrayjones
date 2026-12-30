@@ -34,6 +34,12 @@ This repo uses [Task](https://taskfile.dev) (`task`) with `Taskfile.yml` for com
 - `task info` — Print general info for the resume PDF at `content/web/dan-jones-resume.pdf` via `pdfinfo` (Poppler), including the number of pages and page size. Requires the PDF to already exist (run `task pdf` or `task genpdf` first); no server needed.
 - `task text` — Print a plain-text version of the resume PDF (`pdftotext -layout` on `content/web/dan-jones-resume.pdf`), with the page number prefixed at the beginning of each line (e.g. `2: ...`). Handy for checking what a PDF/ATS parser will extract, and for seeing which content lands on which page. Requires the PDF to already exist; no server needed.
 - `task genpdf` — One-shot PDF generation: starts a temporary Hugo server, generates the resume PDF, then stops the server.
+- `task clean` — Remove generated files: runs `task clean-content`, `task clean-resources`, and `task clean-public` (see below).
+- `task clean-content` — Remove generated/ignored files from `content/` (e.g. the generated resume and cover-letter PDFs, `content/web/dan-jones-resume.pdf` and `content/cover-letter.pdf`). Regenerate them afterwards with `task pdf`/`task genpdf`/`task coverpdf` if needed.
+- `task clean-public` — Remove generated/ignored files from `public/` (the built site).
+- `task clean-resources` — Remove generated/ignored files from `resources/` (Hugo's generated cache, e.g. `resources/_gen/`).
+
+  The `clean*` tasks delete only untracked, git-ignored files (`git ls-files --others --ignored --exclude-standard <folder>`, via the internal `task clean-folder` helper, `rm -v` so deletions are listed); tracked files are never touched.
 
 ## Git Commit Guidelines
 - **Format**: Prepend commit messages with a gitmoji emoji (see https://gitmoji.dev)

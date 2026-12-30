@@ -102,3 +102,35 @@ tasks:
         vars:
           PORT: '{{.TEMPP}}'
           SERVER: '{{.TEMPS}}'
+
+  clean-folder:
+    internal: true
+    cmd: git ls-files --others --ignored --exclude-standard {{.FOLDER}} | xargs -r rm -v
+
+  clean:
+    desc: Removes generated files
+    deps:
+      - clean-content
+      - clean-resources
+      - clean-public
+
+  clean-content:
+    desc: Removes generated files from content folder
+    cmds:
+      - task: clean-folder
+        vars:
+          FOLDER: content/
+
+  clean-public:
+    desc: Removes generated files from public folder
+    cmds:
+      - task: clean-folder
+        vars:
+          FOLDER: public/
+
+  clean-resources:
+    desc: Removes generated files from resources folder
+    cmds:
+      - task: clean-folder
+        vars:
+          FOLDER: resources
