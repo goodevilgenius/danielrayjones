@@ -8,8 +8,9 @@
         <meta name="author" content="Dan Jones"/>
         <meta name="robots" content="noindex"/>
         {{ $options := (dict "targetPath" "cover-letter.css" "outputStyle" "compressed" "enableSourceMap" true) -}}
-        {{- $style := resources.Get "scss/cover-letter.scss" | css.Sass $options | resources.Fingerprint -}}
-        <link rel="stylesheet" href="{{ $style.RelPermalink }}" integrity="{{ $style.Data.Integrity }}"/>
+        {{- with resources.Get "scss/cover-letter.scss" | css.Sass $options }}
+        <style>{{ .Content | safeCSS }}</style>
+        {{- end -}}
     </head>
 <body>
 

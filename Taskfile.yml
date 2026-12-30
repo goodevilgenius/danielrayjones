@@ -61,47 +61,36 @@ tasks:
       - "systemctl --user stop {{.UNIT}}"
       - rm {{.SERVER}}
 
+  pdf-make:
+    cmd: weasyprint public/{{.PDFSOURCE}} {{.PDF}}
+    internal: true
+
   pdf:
-    desc: 'Generates a resume PDF if there hugo server is already running on port {{.PORT}}. Run task serve to start server.'
-    cmd: 'chromium-browser --headless --no-sandbox --disable-gpu --no-pdf-header-footer --virtual-time-budget=8000 --print-to-pdf={{.PDF}} http://localhost:{{.PORT}}/{{.PDFSOURCE}}'
+    desc: Generates a PDF in {{.PDF}} from {{.PDFSOURCE}} using weasyprint
+    cmds:
+      - task: build
+      - task: pdf-make
+
+  coverpdf:
+    desc: Generates a PDF of the page at /cover-letter/. There must first exist a page at content/cover-letter.md for it to work.
+    cmds:
+      - task: build
+        vars:
+          CLI_ARGS: --buildDrafts
+      - task: pdf-make
+        vars:
+          PDF: ./content/cover-letter.pdf
+          PDFSOURCE: cover-letter/index.html
 
   info:
     desc: Prints general info for {{.PDF}}, including the number of pages
+
     cmd: pdfinfo {{.PDF}}
 
   text:
     desc: Prints a plain-text version of {{.PDF}}, with the page number at the beginning of each line.
     cmd: >
       pdftotext -layout {{.PDF}} - | awk 'BEGIN{p=1} /\f/{p++} {print p": "$0}'
-
-  coverpdf:
-    desc: Generates a PDF of the page at /cover-letter/. There must first exist a page at content/cover-letter.md for it to work. The background server must already be running on {{.PORT}}
-    cmds:
-      - task: pdf
-        vars:
-          PDF: ./content/cover-letter.pdf
-          PDFSOURCE: cover-letter/
-
-  genpdf:
-    desc: Starts a hugo server, generates the resume PDF, and then kills the hugo server afterwards.
-    vars:
-      TEMPS:
-        sh: mktemp
-      TEMPP:
-        sh: shuf -i 49152-65535 -n 1
-    cmds:
-      - task: serve
-        vars:
-          PORT: '{{.TEMPP}}'
-          SERVER: '{{.TEMPS}}'
-      - task: pdf
-        vars:
-          PORT: '{{.TEMPP}}'
-          SERVER: '{{.TEMPS}}'
-      - task: kill
-        vars:
-          PORT: '{{.TEMPP}}'
-          SERVER: '{{.TEMPS}}'
 
   clean-folder:
     internal: true
