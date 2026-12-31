@@ -29,6 +29,10 @@ tasks:
       "jobs/dropped/spacely-sprockets/sprocket-designer/2065-03-28"
     cmd: bash scripts/status.sh {{index .MATCH 0}} {{.CLI_ARGS}}
 
+  job:work:
+    desc: Creates a worktree for the given branch and then starts a new opencode session in that worktree optimizing the resume for the job described in that branch.
+    cmd: bash scripts/work.sh {{.CLI_ARGS}}
+
   job:submit:
     desc: Mark a job as submitted
     cmds:
